@@ -115,6 +115,9 @@ settings:
   redis_page:
     title: Redis Keys per Page
     description: Keys the Redis sidebar loads at a time (more on Load more).
+  column_comments:
+    title: Show Column Comments
+    description: Keep each column's comment in its header, below the name. Long comments are truncated; hover a header to read it all.
   null_display:
     title: NULL Display
     description: How NULL values are shown in grids.
